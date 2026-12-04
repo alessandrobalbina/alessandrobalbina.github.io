@@ -8,11 +8,11 @@
   <meta name="keywords" content="Alessandro Balbina, CV, Economics, Tourism, Artificial Intelligence, Python, R, Stata, Econometrics">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Latin+Modern+Roman:ital,wght@0,400;0,700;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
   <style>
     @page {
       size: A4 portrait;
-      margin: 14mm 16mm 14mm 16mm;
+      margin: 14mm 17mm 14mm 17mm;
     }
     *, *::before, *::after {
       box-sizing: border-box;
@@ -20,11 +20,12 @@
       padding: 0;
     }
     body {
-      font-family: 'Latin Modern Roman', 'Newsreader', 'Times New Roman', Times, serif;
-      font-size: 10pt;
-      line-height: 1.34;
+      font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', Times, serif;
+      font-size: 9.6pt;
+      line-height: 1.4;
       color: #1e293b;
       background: #ffffff;
+      font-variant-numeric: lining-nums;
       -webkit-font-smoothing: antialiased;
     }
     a {
@@ -35,111 +36,167 @@
     /* Header */
     .header {
       text-align: center;
-      margin-bottom: 10px;
+      padding-bottom: 8px;
+      margin-bottom: 11px;
+      border-bottom: 0.75pt solid #cbd5e1;
     }
     .header h1 {
-      font-size: 20pt;
+      font-size: 21pt;
       font-weight: 700;
-      color: #11213f;
-      letter-spacing: -0.2px;
-      margin-bottom: 2px;
+      color: #0f2342;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+      margin-bottom: 3px;
     }
     .header .subtitle {
-      font-size: 11pt;
-      font-weight: 700;
+      font-size: 10.5pt;
+      font-weight: 600;
       color: #1e293b;
       margin-bottom: 2px;
     }
     .header .affiliation {
-      font-size: 9.5pt;
+      font-size: 9.4pt;
       color: #475569;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
     }
     .header .contact-links {
       font-size: 8.8pt;
       color: #475569;
-      line-height: 1.45;
+      line-height: 1.5;
     }
     .header .bullet {
-      margin: 0 4px;
+      margin: 0 5px;
       color: #94a3b8;
     }
 
     /* Section Styling */
     section {
-      margin-bottom: 9px;
+      margin-bottom: 11px;
     }
     h2.section-title {
-      font-size: 10.5pt;
+      font-size: 10.2pt;
       font-weight: 700;
-      color: #11213f;
+      color: #0f2342;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      border-bottom: 1.2px solid #11213f;
-      padding-bottom: 2px;
-      margin-bottom: 5px;
+      letter-spacing: 0.08em;
+      border-bottom: 1pt solid #0f2342;
+      padding-bottom: 2.5px;
+      margin-bottom: 6px;
+      break-after: avoid;
+      page-break-after: avoid;
     }
 
     /* Entry Formatting */
     .entry {
-      margin-bottom: 6px;
+      margin-bottom: 7.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .entry:last-child {
+      margin-bottom: 0;
     }
     .entry-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      font-weight: 700;
+      gap: 12px;
+    }
+    h3.entry-title {
       font-size: 9.8pt;
+      font-weight: 700;
       color: #0f172a;
+      line-height: 1.3;
+      margin: 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .entry-date {
+      font-size: 9pt;
+      font-weight: 400;
+      color: #475569;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .entry-sub {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      gap: 12px;
       font-style: italic;
       font-size: 9.2pt;
       color: #334155;
-      margin-bottom: 2px;
+      margin-top: 1px;
+      margin-bottom: 2.5px;
+    }
+    .entry-location {
+      font-size: 8.9pt;
+      color: #475569;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     ul.item-list {
       list-style-type: disc;
-      padding-left: 15px;
-      margin-top: 1px;
+      padding-left: 14px;
+      margin-top: 1.5px;
     }
     ul.item-list li {
-      font-size: 9pt;
-      line-height: 1.32;
+      font-size: 9.1pt;
+      line-height: 1.38;
       color: #1e293b;
-      margin-bottom: 1.5px;
+      margin-bottom: 2px;
     }
 
-    .pub-category {
-      font-size: 9.5pt;
+    /* Publications */
+    h3.pub-category {
+      font-size: 9.4pt;
       font-weight: 700;
-      color: #0f172a;
-      margin-top: 4px;
-      margin-bottom: 2px;
+      color: #0f2342;
+      margin-top: 6px;
+      margin-bottom: 3px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    h3.pub-category:first-of-type {
+      margin-top: 2px;
     }
     .pub-item {
       font-size: 9pt;
-      line-height: 1.32;
-      margin-bottom: 3.5px;
-      padding-left: 14px;
-      text-indent: -14px;
+      line-height: 1.38;
+      margin-bottom: 4px;
+      padding-left: 12px;
+      text-indent: -12px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
+    /* Skills */
     .skills-block {
-      font-size: 9pt;
-      line-height: 1.35;
-      margin-bottom: 4px;
+      font-size: 9.1pt;
+      line-height: 1.42;
+      margin-bottom: 4.5px;
+    }
+    .skills-block:last-child {
+      margin-bottom: 0;
     }
     .skills-label {
       font-weight: 700;
       color: #0f172a;
     }
+    ul.cert-list {
+      list-style-type: disc;
+      padding-left: 14px;
+      margin-top: 2px;
+    }
+    ul.cert-list li {
+      font-size: 9.1pt;
+      line-height: 1.38;
+      margin-bottom: 1.5px;
+    }
 
     .page-break {
       page-break-before: always;
+      break-before: page;
     }
   </style>
 </head>
@@ -149,23 +206,23 @@
   <header class="header">
     <h1>Alessandro Balbina</h1>
     <div class="subtitle">Ph.D. Student in Economics and Business (41st Cycle)</div>
-    <div class="affiliation">Department of Economics and Business Sciences | University of Cagliari, Italy</div>
+    <div class="affiliation">Department of Economics and Business Sciences · University of Cagliari, Italy</div>
     <div class="contact-links">
-      Viale Sant'Ignazio 72, 09122 Cagliari, Italy <span class="bullet">•</span>
-      <a href="mailto:alessandro.balbina@unica.it">alessandro.balbina@unica.it</a> <span class="bullet">•</span>
+      Viale Sant'Ignazio 72, 09122 Cagliari, Italy <span class="bullet">·</span>
+      <a href="mailto:alessandro.balbina@unica.it">alessandro.balbina@unica.it</a> <span class="bullet">·</span>
       <a href="https://alessandrobalbina.github.io/">alessandrobalbina.github.io</a><br>
-      <a href="https://orcid.org/0009-0008-4824-4107">ORCID: 0009-0008-4824-4107</a> <span class="bullet">•</span>
-      <a href="https://scholar.google.com/citations?user=_nKG67gAAAAJ&hl=it">Google Scholar</a> <span class="bullet">•</span>
-      <a href="https://www.linkedin.com/in/alessandrobalbina/">LinkedIn: alessandrobalbina</a> <span class="bullet">•</span>
+      <a href="https://orcid.org/0009-0008-4824-4107">ORCID: 0009-0008-4824-4107</a> <span class="bullet">·</span>
+      <a href="https://scholar.google.com/citations?user=_nKG67gAAAAJ&hl=it">Google Scholar</a> <span class="bullet">·</span>
+      <a href="https://www.linkedin.com/in/alessandrobalbina/">LinkedIn: alessandrobalbina</a> <span class="bullet">·</span>
       <a href="https://github.com/alessandrobalbina">GitHub: alessandrobalbina</a>
     </div>
   </header>
 
   <section>
     <h2 class="section-title">Research Interests</h2>
-    <div class="skills-block" style="margin-bottom: 2px;">
-      Tourism Economics, Artificial Intelligence & Chatbot Adoption in Tourism, Sustainable Destination Management, Microeconometrics, Regional Economics, Spatial Data Analysis & GIS.
-    </div>
+    <p class="skills-block">
+      Tourism Economics, Artificial Intelligence &amp; Chatbot Adoption in Tourism, Sustainable Destination Management, Microeconometrics, Regional Economics, Spatial Data Analysis &amp; GIS.
+    </p>
   </section>
 
   <section>
@@ -173,12 +230,12 @@
 
     <article class="entry">
       <div class="entry-header">
-        <span>Ph.D. in Economics and Business (41st Cycle)</span>
-        <span>Nov 2025 – Present</span>
+        <h3 class="entry-title">Ph.D. in Economics and Business (41st Cycle)</h3>
+        <span class="entry-date">Nov 2025 – Present</span>
       </div>
       <div class="entry-sub">
         <span>University of Cagliari, Department of Economics and Business Sciences</span>
-        <span>Cagliari, Italy</span>
+        <span class="entry-location">Cagliari, Italy</span>
       </div>
       <ul class="item-list">
         <li><strong>Focus:</strong> Consumer adoption of Generative AI and conversational chatbots for travel planning, booking behaviors, and sustainable destination discovery using mixed qualitative and quantitative econometric methodologies.</li>
@@ -188,27 +245,27 @@
 
     <article class="entry">
       <div class="entry-header">
-        <span>M.Sc. in Sustainable Tourism Management and Monitoring</span>
-        <span>2022 – 2025</span>
+        <h3 class="entry-title">M.Sc. in Sustainable Tourism Management and Monitoring</h3>
+        <span class="entry-date">2022 – 2025</span>
       </div>
       <div class="entry-sub">
         <span>University of Cagliari</span>
-        <span>Cagliari, Italy</span>
+        <span class="entry-location">Cagliari, Italy</span>
       </div>
       <ul class="item-list">
-        <li><strong>Grade:</strong> 110/110 cum laude (with honors).</li>
+        <li><strong>Grade:</strong> 110/110 <em>cum laude</em> (with honors).</li>
         <li><strong>Master's Thesis:</strong> <em>"Tourism data, sustainability and shadow tourism estimates. Case study of the municipality of Cagliari"</em>.</li>
       </ul>
     </article>
 
     <article class="entry">
       <div class="entry-header">
-        <span>B.Sc. in Communication Sciences</span>
-        <span>2017 – 2022</span>
+        <h3 class="entry-title">B.Sc. in Communication Sciences</h3>
+        <span class="entry-date">2017 – 2022</span>
       </div>
       <div class="entry-sub">
         <span>University of Cagliari</span>
-        <span>Cagliari, Italy</span>
+        <span class="entry-location">Cagliari, Italy</span>
       </div>
       <ul class="item-list">
         <li><strong>Grade:</strong> 106/110.</li>
@@ -218,33 +275,33 @@
   </section>
 
   <section>
-    <h2 class="section-title">Publications & Scientific Contributions</h2>
+    <h2 class="section-title">Publications &amp; Scientific Contributions</h2>
 
-    <div class="pub-category">Conference Papers & Proceedings</div>
+    <h3 class="pub-category">Conference Papers &amp; Proceedings</h3>
     <div class="pub-item">
-      • <strong>Balbina, A.</strong>, Vincis, A., & Dessì, C. (2026). <em>"Driving Sustainable Destinations through Digital Transformation: A Qualitative Inquiry into Local SMEs in Sardinia"</em>. <strong>6th ICEM Conference 2026</strong>, Valencia, Spain (Conference Abstract, Presented Remotely).
+      • <strong>Balbina, A.</strong>, Vincis, A., &amp; Dessì, C. (2026). <em>"Driving Sustainable Destinations through Digital Transformation: A Qualitative Inquiry into Local SMEs in Sardinia"</em>. <strong>6th ICEM Conference 2026</strong>, Valencia, Spain (Conference Abstract, Presented Remotely).
     </div>
     <div class="pub-item">
-      • Vincis, A., Tedde, D., <strong>Balbina, A.</strong>, & Dessì, C. (2026). <em>"AI Literacy as a Hiring Signal in Project Management Recruitment"</em>. <strong>Sinergie-SIMA Management Conference 2026 Proceedings</strong>, University of Pavia, ISBN: 979-12-243-4261-8.
+      • Vincis, A., Tedde, D., <strong>Balbina, A.</strong>, &amp; Dessì, C. (2026). <em>"AI Literacy as a Hiring Signal in Project Management Recruitment"</em>. <strong>Sinergie-SIMA Management Conference 2026 Proceedings</strong>, University of Pavia, ISBN: 979-12-243-4261-8.
     </div>
     <div class="pub-item">
-      • Dessì, C., Vincis, A., <strong>Balbina, A.</strong>, & Succa, A. (2026). <em>"Dual-Speed Transformation After Succession: Why Family Business Groups Change while Staying the Same"</em>. <strong>Sinergie-SIMA Management Conference 2026 Proceedings</strong>, University of Pavia, ISBN: 979-12-243-4261-8.
+      • Dessì, C., Vincis, A., <strong>Balbina, A.</strong>, &amp; Succa, A. (2026). <em>"Dual-Speed Transformation After Succession: Why Family Business Groups Change while Staying the Same"</em>. <strong>Sinergie-SIMA Management Conference 2026 Proceedings</strong>, University of Pavia, ISBN: 979-12-243-4261-8.
     </div>
 
-    <div class="pub-category" style="margin-top: 3px;">Working Papers & Book Chapters</div>
+    <h3 class="pub-category">Working Papers &amp; Book Chapters</h3>
     <div class="pub-item">
-      • Dessì, C., Vincis, A., & <strong>Balbina, A.</strong> (In press). <em>"People Management in AI-Enabled SMEs: A Human-Centered Capability Perspective"</em>. Book chapter in <em>Innovation in Human Centered Sustainability: Human Centered Sustainability in the AI Age</em>.
+      • Dessì, C., Vincis, A., &amp; <strong>Balbina, A.</strong> (In press). <em>"People Management in AI-Enabled SMEs: A Human-Centered Capability Perspective"</em>. Book chapter in <em>Innovation in Human Centered Sustainability: Human Centered Sustainability in the AI Age</em>.
     </div>
     <div class="pub-item">
       • <strong>Balbina, A.</strong> (Working Paper). <em>"Adoption of Artificial Intelligence by Tourists: A Literature Review"</em>. Working paper on generative trip planning and booking behavior.
     </div>
 
-    <div class="pub-category" style="margin-top: 3px;">Presentations & Invited Talks</div>
+    <h3 class="pub-category">Presentations &amp; Invited Talks</h3>
     <div class="pub-item">
-      • Dessì, C. & <strong>Balbina, A.</strong> (2026). <em>"Cineturismo, immaginario audiovisivo e territorio: dalla letteratura internazionale al caso locale de L'Isola di Pietro"</em>. Invited lecture at <em>Ogni film è un viaggio</em>, Società Umanitaria, Cagliari, Italy.
+      • Dessì, C. &amp; <strong>Balbina, A.</strong> (2026). <em>"Cineturismo, immaginario audiovisivo e territorio: dalla letteratura internazionale al caso locale de L'Isola di Pietro"</em>. Invited lecture at <em>Ogni film è un viaggio</em>, Società Umanitaria, Cagliari, Italy.
     </div>
 
-    <div class="pub-category" style="margin-top: 3px;">Honors & Academic Awards</div>
+    <h3 class="pub-category">Honors &amp; Academic Awards</h3>
     <div class="pub-item">
       • <strong>Outstanding Young Scholar Reviewer Award (2026)</strong> — Sinergie-SIMA Management Conference.
     </div>
@@ -258,12 +315,12 @@
 
     <article class="entry">
       <div class="entry-header">
-        <span>Consultant for Local Development and Tourism (Higher Apprenticeship)</span>
-        <span>Apr 2025 – Dec 2025</span>
+        <h3 class="entry-title">Consultant for Local Development and Tourism (Higher Apprenticeship)</h3>
+        <span class="entry-date">Apr 2025 – Dec 2025</span>
       </div>
       <div class="entry-sub">
         <span>Rete Gaia</span>
-        <span>Sardinia, Italy (Hybrid)</span>
+        <span class="entry-location">Sardinia, Italy (Hybrid)</span>
       </div>
       <ul class="item-list">
         <li>Designed and coordinated local sustainable tourism development initiatives, evaluating territorial supply and demand trends across regional municipalities.</li>
@@ -274,12 +331,26 @@
 
     <article class="entry">
       <div class="entry-header">
-        <span>Data Analyst (Internship)</span>
-        <span>Sep 2024 – Dec 2024</span>
+        <h3 class="entry-title">Research Contributor</h3>
+        <span class="entry-date">2025</span>
+      </div>
+      <div class="entry-sub">
+        <span>Sardinian Roots Project (e.INS)</span>
+        <span class="entry-location">Cagliari, Italy</span>
+      </div>
+      <ul class="item-list">
+        <li>Contributed to quantitative and qualitative research on roots tourism, designing tailored visitor pathways for the global Sardinian diaspora.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-header">
+        <h3 class="entry-title">Data Analyst (Internship)</h3>
+        <span class="entry-date">Sep 2024 – Dec 2024</span>
       </div>
       <div class="entry-sub">
         <span>Municipality of Cagliari, Tourism Office</span>
-        <span>Cagliari, Italy</span>
+        <span class="entry-location">Cagliari, Italy</span>
       </div>
       <ul class="item-list">
         <li>Conducted statistical analyses on municipal tourism datasets, short-term rental dynamics, and seasonal capacity indicators.</li>
@@ -289,12 +360,12 @@
 
     <article class="entry">
       <div class="entry-header">
-        <span>University Tutor – B.Sc. in Economics and Business Management</span>
-        <span>Nov 2023 – Sep 2024</span>
+        <h3 class="entry-title">University Tutor – B.Sc. in Economics and Business Management</h3>
+        <span class="entry-date">Nov 2023 – Sep 2024</span>
       </div>
       <div class="entry-sub">
         <span>University of Cagliari</span>
-        <span>Cagliari, Italy (Hybrid)</span>
+        <span class="entry-location">Cagliari, Italy (Hybrid)</span>
       </div>
       <ul class="item-list">
         <li>Mentored and supported over 300+ undergraduate students across economics, business management, and foundational coursework.</li>
@@ -304,26 +375,12 @@
 
     <article class="entry">
       <div class="entry-header">
-        <span>Research Contributor</span>
-        <span>2025</span>
-      </div>
-      <div class="entry-sub">
-        <span>Sardinian Roots Project (e.INS)</span>
-        <span>Cagliari, Italy</span>
-      </div>
-      <ul class="item-list">
-        <li>Contributed to quantitative and qualitative research on roots tourism, designing tailored visitor pathways for the global Sardinian diaspora.</li>
-      </ul>
-    </article>
-
-    <article class="entry">
-      <div class="entry-header">
-        <span>Airport Ground Handling Agent (Seasonal)</span>
-        <span>Jun 2018 – Oct 2022</span>
+        <h3 class="entry-title">Airport Ground Handling Agent (Seasonal)</h3>
+        <span class="entry-date">Jun 2018 – Oct 2022</span>
       </div>
       <div class="entry-sub">
         <span>SOGAERDYN S.p.A. – Cagliari-Elmas International Airport (CAG)</span>
-        <span>Cagliari, Italy</span>
+        <span class="entry-location">Cagliari, Italy</span>
       </div>
       <ul class="item-list">
         <li>Managed front-line passenger reception, flight check-in, documentation compliance, and boarding operations across 4 high-intensity summer seasons (4 years, 5 months cumulative).</li>
@@ -333,16 +390,16 @@
   </section>
 
   <section>
-    <h2 class="section-title">Leadership & Community Service</h2>
+    <h2 class="section-title">Leadership &amp; Community Service</h2>
 
     <article class="entry">
       <div class="entry-header">
-        <span>Scout Leader & Youth Educator</span>
-        <span>2018 – Present</span>
+        <h3 class="entry-title">Scout Leader &amp; Youth Educator</h3>
+        <span class="entry-date">2018 – Present</span>
       </div>
       <div class="entry-sub">
         <span>AGESCI (Italian Catholic Guides and Scouts Association)</span>
-        <span>Cagliari, Italy</span>
+        <span class="entry-location">Cagliari, Italy</span>
       </div>
       <ul class="item-list">
         <li>18+ years of active scouting background; leading and mentoring youth groups (ages 8–19) in team collaboration, environmental ethics, and active citizenship.</li>
@@ -352,15 +409,15 @@
   </section>
 
   <section>
-    <h2 class="section-title">Skills & Certifications</h2>
+    <h2 class="section-title">Skills &amp; Certifications</h2>
 
     <div class="skills-block">
-      <span class="skills-label">Statistical, Econometric & Programming:</span>
+      <span class="skills-label">Statistical, Econometric &amp; Programming:</span>
       Python (Pandas, NumPy, Scikit-learn, Matplotlib, Data Scraping), R (Tidyverse, plm, ggplot2), Stata, SQL, Advanced Microsoft Excel, Git/GitHub.
     </div>
 
     <div class="skills-block">
-      <span class="skills-label">Spatial Analysis & Specialized Software:</span>
+      <span class="skills-label">Spatial Analysis &amp; Specialized Software:</span>
       Geographic Information Systems (QGIS / GIS), Open Data Mapping, Amadeus Altéa DCS Suite, iPort.
     </div>
 
@@ -370,10 +427,12 @@
     </div>
 
     <div class="skills-block">
-      <span class="skills-label">Certifications & Driving:</span>
-      • IBSEN Entrepreneurship Workshop Series (IBSEN Network, Feb 2025).<br>
-      • BLSD – Basic Life Support Defibrillation (Ircomunità A.p.s., ID: 20220000235718, valid through Jun 2026).<br>
-      • Driving Licenses: Italian Categories A, B.
+      <span class="skills-label">Certifications &amp; Driving:</span>
+      <ul class="cert-list">
+        <li>IBSEN Entrepreneurship Workshop Series (IBSEN Network, Feb 2025).</li>
+        <li>BLSD – Basic Life Support Defibrillation (Ircomunità A.p.s., ID: 20220000235718, valid through Jun 2026).</li>
+        <li>Driving Licenses: Italian Categories A, B.</li>
+      </ul>
     </div>
   </section>
 
