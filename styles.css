@@ -801,7 +801,7 @@ body {
   grid-template-columns: 1fr max-content;
   align-items: center;
   justify-content: space-between;
-  gap: 1.5rem;
+  gap: clamp(1.5rem, 3vw, 2.75rem);
 }
 
 .hero-copy {
@@ -980,12 +980,12 @@ h1 {
 .profile-photo {
   grid-column: 2;
   justify-self: end;
-  width: 210px;
-  height: 210px;
-  aspect-ratio: 1 / 1;
+  width: clamp(210px, 23vw, 260px);
+  aspect-ratio: 4 / 5;
   border-radius: var(--radius);
-  border: none;
-  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 6px;
   overflow: hidden;
   position: relative;
 }
@@ -994,20 +994,13 @@ h1 {
   display: block;
   width: 100%;
   height: 100%;
+  border-radius: calc(var(--radius) - 7px);
   object-fit: cover;
-  object-position: center;
+  object-position: 50% 18%;
 }
 
-.profile-photo::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-}
-
-.profile-photo[aria-label] {
-  background-position: center center;
+[data-theme="dark"] .profile-photo img {
+  filter: brightness(0.95) contrast(1.02);
 }
 
 h2 {
@@ -2125,10 +2118,16 @@ li a {
   }
 
   .profile-photo {
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
+    width: min(195px, 52vw);
+    height: auto;
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius);
+    padding: 5px;
     margin: 0 auto;
+  }
+
+  .profile-photo img {
+    border-radius: calc(var(--radius) - 6px);
   }
 
   .hero-copy {
