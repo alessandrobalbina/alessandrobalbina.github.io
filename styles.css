@@ -3410,3 +3410,52 @@ a.btn:active,
     padding: 1.25rem;
   }
 }
+
+/* Academic Memberships */
+.memberships-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.membership-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 44px;
+  padding: 0.95rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.2s var(--ease-apple), border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.membership-item:hover,
+.membership-item:focus-visible {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+
+.membership-item:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.membership-acronym {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+}
+
+.membership-name {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
