@@ -455,7 +455,7 @@ def _render_shell_footer(lang: str) -> str:
         else "Research notes, projects &amp; reflections."
     )
     return f"""      <footer class="card site-footer" role="contentinfo">
-        <div>© Alessandro Balbina (2026)</div>
+        <div>© Alessandro Balbina (2027)</div>
         <span class="site-footer-quote">{quote_text}</span>
       </footer>
     </main>
